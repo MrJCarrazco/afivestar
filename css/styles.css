@@ -1226,3 +1226,6 @@ html.anim-fallback .section>.container::before,html.anim-fallback .section>.cont
 @media(max-width:900px){.gallery-slots{grid-template-columns:1fr}}
 .footer-credit{margin-top:18px;font-size:.9rem;color:var(--mint,#cde8d8)}
 .footer-credit a{color:var(--gold,#f5c518);text-decoration:underline;text-underline-offset:3px}
+
+/* Keep the floating call button visible just above the new call bar on mobile, so the mobile menu and focus code that measure it still work. */
+@media(max-width:768px){.call-fab{display:flex;bottom:68px;right:12px}}
