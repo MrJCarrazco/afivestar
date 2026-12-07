@@ -63,6 +63,26 @@
   }
 
   // Animation audit v3: auto-enroll content blocks as reveals on pages
+
+/* Mobile sticky tap-to-call bar: added on every page that loads this shared script. */
+(function () {
+  if (document.querySelector(".call-bar")) return;
+  var bar = document.createElement("div");
+  bar.className = "call-bar";
+  bar.setAttribute("role", "navigation");
+  bar.setAttribute("aria-label", "Call or get a quote");
+  var call = document.createElement("a");
+  call.className = "call-bar-call";
+  call.href = "tel:+19072056902";
+  call.textContent = "\u260E Call (907) 205-6902";
+  var quote = document.createElement("a");
+  quote.className = "call-bar-quote";
+  quote.href = "contact.html";
+  quote.textContent = "Get a quote";
+  bar.appendChild(call);
+  bar.appendChild(quote);
+  document.body.appendChild(bar);
+})();
   // that have none (town/service/contact pages felt static)
   try {
     document.querySelectorAll(".card, .service-row, .scene-card, .expect-step, details.faq, .quote-panel, .step, .photo-card, .guarantee-inner").forEach(function (el) {
