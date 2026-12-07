@@ -1229,3 +1229,7 @@ html.anim-fallback .section>.container::before,html.anim-fallback .section>.cont
 
 /* Keep the floating call button visible just above the new call bar on mobile, so the mobile menu and focus code that measure it still work. */
 @media(max-width:768px){.call-fab{display:flex;bottom:68px;right:12px}}
+
+/* Town page links line (home + services) */
+.town-links{text-align:center;margin:20px auto 4px;font-size:1.02rem}
+.town-links a{font-weight:700}
